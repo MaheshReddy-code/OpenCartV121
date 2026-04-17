@@ -1,0 +1,822 @@
+22:37:11.931 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:37:11.937 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+22:37:11.938 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:37:11.939 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:37:11.940 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:37:11.940 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:37:11.964 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:37:11.965 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:37:11.971 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 3 ms.
+22:37:11.988 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 17 ms.
+22:37:11.990 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:37:11.990 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:37:11.991 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:37:11.991 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:37:11.991 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:37:11.991 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:37:11.992 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:37:11.992 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:37:11.992 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:37:11.993 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+22:37:11.997 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:37:11.997 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:37:11.997 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:37:11.997 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:37:11.998 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:37:11.999 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:37:12.001 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:37:12.001 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:37:12.001 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:37:12.001 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:37:12.008 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\AppData\Local\Temp\testng-eclipse--354916633\testng-customsuite.xml
+
+22:37:12.024 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+22:37:16.618 [main] INFO  testBase.BaseClass - **** Starting TC001_TC001_AccountRegistrationTest  ****
+22:37:16.792 [main] INFO  testBase.BaseClass - click on My Account link....
+22:37:17.355 [main] INFO  testBase.BaseClass - click on Register link ....
+22:37:17.359 [main] INFO  testBase.BaseClass - Providing customer details......
+22:37:19.835 [main] INFO  testBase.BaseClass - Validating expected message....
+22:37:19.875 [main] INFO  testBase.BaseClass - **** Finished TC001_TC001_AccountRegistrationTest  ****
+22:37:20.115 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@61799544: 38 ms
+22:37:20.116 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@6a10b263: 1 ms
+22:37:20.122 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@7fab4be7: 5 ms
+22:37:20.126 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@7435a578: 4 ms
+22:37:20.129 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@70e3f36f: 3 ms
+22:37:20.130 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@49601f82: 0 ms
+22:47:40.297 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+22:47:40.301 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:47:40.302 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:47:40.302 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:47:40.304 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:47:40.304 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:47:40.304 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:47:40.305 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:47:40.310 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+22:47:40.326 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 15 ms.
+22:47:40.328 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+22:47:40.328 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:47:40.328 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:47:40.328 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:47:40.328 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:47:40.328 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:47:40.330 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:47:40.330 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:47:40.330 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:47:40.330 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:47:40.333 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:47:40.333 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:47:40.333 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:47:40.334 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:47:40.334 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:47:40.335 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:47:40.336 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:47:40.336 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:47:40.336 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:47:40.336 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:47:40.343 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\AppData\Local\Temp\testng-eclipse-247086224\testng-customsuite.xml
+
+22:47:40.358 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+22:47:42.734 [main] INFO  testBase.BaseClass - **** Starting TC001_TC001_AccountRegistrationTest  ****
+22:47:42.865 [main] INFO  testBase.BaseClass - click on My Account link....
+22:47:43.351 [main] INFO  testBase.BaseClass - click on Register link ....
+22:47:43.351 [main] INFO  testBase.BaseClass - Providing customer details......
+22:47:45.497 [main] INFO  testBase.BaseClass - Validating expected message....
+22:47:45.545 [main] INFO  testBase.BaseClass - **** Finished TC001_TC001_AccountRegistrationTest  ****
+22:47:45.798 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@398474a2: 35 ms
+22:47:45.800 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@70abf9b0: 1 ms
+22:47:45.806 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@4f186450: 6 ms
+22:47:45.811 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@29f0c4f2: 5 ms
+22:47:45.815 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@2b214b94: 4 ms
+22:47:45.815 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@70e3f36f: 0 ms
+22:52:46.684 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\AppData\Local\Temp\testng-eclipse--386168305\testng-customsuite.xml"
+22:52:46.843 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+22:52:46.847 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+22:52:46.849 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:52:46.849 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:52:46.850 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:52:46.851 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:52:46.852 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:52:46.852 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:52:46.856 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+22:52:46.871 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 14 ms.
+22:52:46.872 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:52:46.872 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:52:46.873 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:52:46.873 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:52:46.873 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:52:46.873 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:52:46.874 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:52:46.874 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:52:46.874 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:52:46.875 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+22:52:46.878 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:52:46.879 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:52:46.879 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:52:46.879 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:52:46.880 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:52:46.880 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:52:46.882 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:52:46.882 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:52:46.882 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:52:46.882 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:52:46.890 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\AppData\Local\Temp\testng-eclipse--386168305\testng-customsuite.xml
+
+22:52:46.904 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+22:52:49.096 [main] INFO  testBase.BaseClass - **** Starting TC001_TC001_AccountRegistrationTest  ****
+22:52:49.235 [main] INFO  testBase.BaseClass - click on My Account link....
+22:52:49.762 [main] INFO  testBase.BaseClass - click on Register link ....
+22:52:49.764 [main] INFO  testBase.BaseClass - Providing customer details......
+22:52:52.428 [main] INFO  testBase.BaseClass - Validating expected message....
+22:52:52.462 [main] INFO  testBase.BaseClass - **** Finished TC001_TC001_AccountRegistrationTest  ****
+22:52:52.701 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@398474a2: 32 ms
+22:52:52.702 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@70abf9b0: 1 ms
+22:52:52.707 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@4f186450: 5 ms
+22:52:52.710 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@29f0c4f2: 3 ms
+22:52:52.714 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@2b214b94: 3 ms
+22:52:52.714 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@70e3f36f: 0 ms
+22:53:10.812 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\AppData\Local\Temp\testng-eclipse-1728842371\testng-customsuite.xml"
+22:53:10.973 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:53:10.976 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:53:10.978 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:53:10.978 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:53:10.978 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:53:10.978 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:53:10.979 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:53:10.979 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:53:10.985 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+22:53:10.999 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 14 ms.
+22:53:10.999 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:53:11.001 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:53:11.001 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:53:11.001 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:53:11.002 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:53:11.002 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:53:11.003 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:53:11.003 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:53:11.003 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:53:11.003 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:53:11.005 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:53:11.005 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:53:11.005 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:53:11.005 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:53:11.006 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:53:11.006 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:53:11.008 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:53:11.008 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:53:11.008 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+22:53:11.008 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+22:53:11.015 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\AppData\Local\Temp\testng-eclipse-1728842371\testng-customsuite.xml
+
+22:53:11.029 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+22:53:13.084 [main] INFO  testBase.BaseClass - **** Starting TC001_TC001_AccountRegistrationTest  ****
+22:53:13.213 [main] INFO  testBase.BaseClass - click on My Account link....
+22:53:13.653 [main] INFO  testBase.BaseClass - click on Register link ....
+22:53:13.661 [main] INFO  testBase.BaseClass - Providing customer details......
+22:53:15.830 [main] INFO  testBase.BaseClass - Validating expected message....
+22:53:16.104 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@51ec2df1: 33 ms
+22:53:16.114 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@432034a: 10 ms
+22:53:16.122 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@10876a6: 8 ms
+22:53:16.127 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@3b6c624: 5 ms
+22:53:16.134 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@652ab8d9: 6 ms
+22:53:16.134 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@14fc5d40: 0 ms
+23:00:12.862 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\AppData\Local\Temp\testng-eclipse-1795015893\testng-customsuite.xml"
+23:00:13.030 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:00:13.032 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+23:00:13.034 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:00:13.034 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:00:13.035 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:00:13.035 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:00:13.035 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:00:13.035 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:00:13.040 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+23:00:13.054 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 14 ms.
+23:00:13.055 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:00:13.056 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:00:13.056 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:00:13.056 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:00:13.057 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:00:13.057 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:00:13.057 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:00:13.058 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:00:13.058 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:00:13.058 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:00:13.062 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:00:13.062 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:00:13.062 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:00:13.062 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:00:13.062 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:00:13.063 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:00:13.065 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:00:13.065 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:00:13.065 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:00:13.065 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:00:13.071 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\AppData\Local\Temp\testng-eclipse-1795015893\testng-customsuite.xml
+
+23:00:13.085 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 2 ms.
+23:00:15.580 [main] INFO  testBase.BaseClass - **** Starting TC001_TC001_AccountRegistrationTest  ****
+23:00:15.727 [main] INFO  testBase.BaseClass - click on My Account link....
+23:00:16.361 [main] INFO  testBase.BaseClass - click on Register link ....
+23:00:16.361 [main] INFO  testBase.BaseClass - Providing customer details......
+23:00:21.442 [main] INFO  testBase.BaseClass - Validating expected message....
+23:00:21.471 [main] ERROR testBase.BaseClass - Test failed
+23:00:21.471 [main] DEBUG testBase.BaseClass - Debug logs....
+23:00:21.475 [main] INFO  testBase.BaseClass - **** Finished TC001_TC001_AccountRegistrationTest  ****
+23:00:21.775 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@61799544: 35 ms
+23:00:21.776 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@6a10b263: 1 ms
+23:00:21.782 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@7fab4be7: 6 ms
+23:00:21.786 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@7435a578: 3 ms
+23:00:21.789 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@70e3f36f: 3 ms
+23:00:21.789 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@49601f82: 0 ms
+23:01:10.377 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\AppData\Local\Temp\testng-eclipse-208204160\testng-customsuite.xml"
+23:01:10.531 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:10.534 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+23:01:10.535 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:10.535 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:10.535 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:10.536 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:10.536 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:10.536 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:10.541 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+23:01:10.548 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 6 ms.
+23:01:10.550 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:10.550 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:10.550 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:10.550 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:10.551 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:10.551 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:10.552 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:10.552 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:10.552 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:10.552 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:10.555 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:10.555 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:10.555 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:10.555 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:10.556 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:10.556 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:10.558 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:10.558 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:10.558 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:10.558 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:10.564 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\AppData\Local\Temp\testng-eclipse-208204160\testng-customsuite.xml
+
+23:01:10.585 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 11 ms.
+23:01:15.365 [main] INFO  testBase.BaseClass - **** Starting TC001_TC001_AccountRegistrationTest  ****
+23:01:15.580 [main] INFO  testBase.BaseClass - click on My Account link....
+23:01:16.544 [main] INFO  testBase.BaseClass - click on Register link ....
+23:01:16.544 [main] INFO  testBase.BaseClass - Providing customer details......
+23:01:19.368 [main] INFO  testBase.BaseClass - Validating expected message....
+23:01:19.405 [main] ERROR testBase.BaseClass - Test failed
+23:01:19.405 [main] DEBUG testBase.BaseClass - Debug logs....
+23:01:19.405 [main] INFO  testBase.BaseClass - **** Finished TC001_TC001_AccountRegistrationTest  ****
+23:01:19.625 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@61799544: 29 ms
+23:01:19.627 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@6a10b263: 1 ms
+23:01:19.633 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@7fab4be7: 6 ms
+23:01:19.638 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@7435a578: 5 ms
+23:01:19.642 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@70e3f36f: 4 ms
+23:01:19.642 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@49601f82: 0 ms
+23:01:39.573 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\AppData\Local\Temp\testng-eclipse-721105092\testng-customsuite.xml"
+23:01:39.723 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:39.725 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+23:01:39.727 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:39.727 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:39.728 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:39.728 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:39.728 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:39.729 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:39.733 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+23:01:39.741 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 7 ms.
+23:01:39.742 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:39.743 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+23:01:39.743 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:39.743 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:39.743 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:39.744 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:39.744 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:39.744 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:39.745 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:39.745 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:39.748 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:39.748 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:39.748 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:39.749 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:39.749 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:39.750 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+23:01:39.751 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:39.751 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:39.751 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:39.751 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:39.757 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\AppData\Local\Temp\testng-eclipse-721105092\testng-customsuite.xml
+
+23:01:39.780 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 5 ms.
+23:01:42.956 [main] INFO  testBase.BaseClass - **** Starting TC001_TC001_AccountRegistrationTest  ****
+23:01:43.160 [main] INFO  testBase.BaseClass - click on My Account link....
+23:01:44.155 [main] INFO  testBase.BaseClass - click on Register link ....
+23:01:44.155 [main] INFO  testBase.BaseClass - Providing customer details......
+23:01:46.384 [main] INFO  testBase.BaseClass - Validating expected message....
+23:01:46.421 [main] ERROR testBase.BaseClass - Test failed
+23:01:46.421 [main] DEBUG testBase.BaseClass - Debug logs....
+23:01:46.421 [main] INFO  testBase.BaseClass - **** Finished TC001_TC001_AccountRegistrationTest  ****
+23:01:46.660 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@398474a2: 35 ms
+23:01:46.661 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@70abf9b0: 1 ms
+23:01:46.666 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@4f186450: 5 ms
+23:01:46.670 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@29f0c4f2: 4 ms
+23:01:46.674 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@2b214b94: 4 ms
+23:01:46.675 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@70e3f36f: 0 ms
+23:16:18.934 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\AppData\Local\Temp\testng-eclipse--272809707\testng-customsuite.xml"
+23:16:19.093 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:16:19.096 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+23:16:19.097 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:16:19.098 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:16:19.098 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:16:19.098 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:16:19.099 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:16:19.099 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:16:19.104 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 3 ms.
+23:16:19.117 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 12 ms.
+23:16:19.119 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:16:19.119 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:16:19.120 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:16:19.120 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:16:19.120 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:16:19.120 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:16:19.121 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:16:19.121 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:16:19.121 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:16:19.121 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:16:19.125 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:16:19.125 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:16:19.125 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:16:19.125 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:16:19.126 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:16:19.126 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:16:19.128 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:16:19.128 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:16:19.128 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:16:19.128 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:16:19.135 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\AppData\Local\Temp\testng-eclipse--272809707\testng-customsuite.xml
+
+23:16:19.149 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+23:16:24.447 [main] INFO  testBase.BaseClass - **** Starting TC001_TC001_AccountRegistrationTest  ****
+23:16:24.586 [main] INFO  testBase.BaseClass - click on My Account link....
+23:16:25.105 [main] INFO  testBase.BaseClass - click on Register link ....
+23:16:25.105 [main] INFO  testBase.BaseClass - Providing customer details......
+23:16:28.576 [main] INFO  testBase.BaseClass - Validating expected message....
+23:16:28.650 [main] INFO  testBase.BaseClass - **** Finished TC001_TC001_AccountRegistrationTest  ****
+23:16:29.319 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@61799544: 54 ms
+23:16:29.320 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@6a10b263: 1 ms
+23:16:29.349 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@7fab4be7: 29 ms
+23:16:29.354 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@7435a578: 5 ms
+23:16:29.358 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@70e3f36f: 4 ms
+23:16:29.358 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@49601f82: 0 ms
+23:54:58.054 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+23:54:58.264 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+23:55:01.275 [main] INFO  testBase.BaseClass - **** Starting TC001_TC001_AccountRegistrationTest  ****
+23:55:01.394 [main] INFO  testBase.BaseClass - click on My Account link....
+23:55:02.745 [main] INFO  testBase.BaseClass - click on Register link ....
+23:55:02.748 [main] INFO  testBase.BaseClass - Providing customer details......
+23:55:07.235 [main] INFO  testBase.BaseClass - Validating expected message....
+23:55:07.277 [main] INFO  testBase.BaseClass - **** Finished TC001_TC001_AccountRegistrationTest  ****
+00:01:18.029 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\crossbrowsertesting.xml"
+00:01:18.184 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\crossbrowsertesting.xml
+
+00:01:53.659 [main] INFO  testBase.BaseClass - **** Starting TC001_TC001_AccountRegistrationTest  ****
+00:01:53.820 [main] INFO  testBase.BaseClass - click on My Account link....
+00:01:54.352 [main] INFO  testBase.BaseClass - click on Register link ....
+00:01:54.359 [main] INFO  testBase.BaseClass - Providing customer details......
+00:01:55.909 [main] INFO  testBase.BaseClass - Validating expected message....
+00:01:55.925 [main] INFO  testBase.BaseClass - **** Finished TC001_TC001_AccountRegistrationTest  ****
+00:02:03.277 [main] INFO  testBase.BaseClass - **** Starting TC001_TC001_AccountRegistrationTest  ****
+00:02:03.341 [main] INFO  testBase.BaseClass - click on My Account link....
+00:02:03.964 [main] INFO  testBase.BaseClass - click on Register link ....
+00:02:03.964 [main] INFO  testBase.BaseClass - Providing customer details......
+00:02:04.291 [main] INFO  testBase.BaseClass - Validating expected message....
+00:02:05.186 [main] INFO  testBase.BaseClass - **** Finished TC001_TC001_AccountRegistrationTest  ****
+00:02:48.966 [main] INFO  testBase.BaseClass - **** Starting TC001_TC001_AccountRegistrationTest  ****
+00:02:49.251 [main] INFO  testBase.BaseClass - click on My Account link....
+00:02:50.337 [main] INFO  testBase.BaseClass - click on Register link ....
+00:02:50.337 [main] INFO  testBase.BaseClass - Providing customer details......
+00:02:51.422 [main] INFO  testBase.BaseClass - Validating expected message....
+00:03:01.461 [main] ERROR testBase.BaseClass - Test failed
+00:03:01.461 [main] DEBUG testBase.BaseClass - Debug logs....
+00:03:01.461 [main] INFO  testBase.BaseClass - **** Finished TC001_TC001_AccountRegistrationTest  ****
+00:05:31.408 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\crossbrowsertesting.xml"
+00:05:31.548 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\crossbrowsertesting.xml
+
+00:05:33.773 [TestNG-tests-1] INFO  testBase.BaseClass - **** Starting TC001_TC001_AccountRegistrationTest  ****
+00:05:33.785 [TestNG-tests-2] INFO  testBase.BaseClass - **** Starting TC001_TC001_AccountRegistrationTest  ****
+00:05:33.890 [TestNG-tests-2] INFO  testBase.BaseClass - click on My Account link....
+00:05:33.989 [TestNG-tests-1] INFO  testBase.BaseClass - click on My Account link....
+00:05:34.278 [TestNG-tests-2] INFO  testBase.BaseClass - click on Register link ....
+00:05:34.283 [TestNG-tests-2] INFO  testBase.BaseClass - Providing customer details......
+00:05:34.433 [TestNG-tests-1] INFO  testBase.BaseClass - click on Register link ....
+00:05:34.433 [TestNG-tests-1] INFO  testBase.BaseClass - Providing customer details......
+00:05:34.814 [TestNG-tests-2] INFO  testBase.BaseClass - Validating expected message....
+00:05:36.259 [TestNG-tests-2] INFO  testBase.BaseClass - **** Finished TC001_TC001_AccountRegistrationTest  ****
+00:05:36.347 [TestNG-tests-1] INFO  testBase.BaseClass - Validating expected message....
+00:05:36.374 [TestNG-tests-1] INFO  testBase.BaseClass - **** Finished TC001_TC001_AccountRegistrationTest  ****
+00:05:37.020 [TestNG-tests-3] INFO  testBase.BaseClass - **** Starting TC001_TC001_AccountRegistrationTest  ****
+00:05:37.111 [TestNG-tests-3] INFO  testBase.BaseClass - click on My Account link....
+00:05:37.423 [TestNG-tests-3] INFO  testBase.BaseClass - click on Register link ....
+00:05:37.423 [TestNG-tests-3] INFO  testBase.BaseClass - Providing customer details......
+00:05:38.392 [TestNG-tests-3] INFO  testBase.BaseClass - Validating expected message....
+00:05:38.407 [TestNG-tests-3] INFO  testBase.BaseClass - **** Finished TC001_TC001_AccountRegistrationTest  ****
+00:36:20.899 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+00:36:21.084 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+00:37:48.268 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+00:37:48.452 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+00:41:58.337 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+00:41:58.535 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+00:42:52.391 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+00:42:52.583 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+00:42:54.862 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Starting TC001_TC001_AccountRegistrationTest  ****
+00:42:54.965 [main] INFO  testCases.TC001_AccountRegistrationTest - click on My Account link....
+00:42:55.393 [main] INFO  testCases.TC001_AccountRegistrationTest - click on Register link ....
+00:42:55.395 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details......
+00:42:56.344 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message....
+00:42:57.727 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Finished TC001_TC001_AccountRegistrationTest  ****
+09:09:18.548 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+09:09:18.737 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+09:13:23.490 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+09:13:23.695 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+09:13:27.435 [main] INFO  testCases.TC002_LoginTest - **** Starting TC002_LoginPage ****
+09:13:28.981 [main] INFO  testCases.TC002_LoginTest - **** Finished TC002_LoginPage ****
+09:17:33.066 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+09:17:33.276 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+09:17:35.795 [main] INFO  testCases.TC002_LoginTest - **** Starting TC002_LoginPage ****
+09:17:38.013 [main] INFO  testCases.TC002_LoginTest - **** Finished TC002_LoginPage ****
+00:24:11.278 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+00:24:11.424 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+00:26:00.484 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+00:26:00.613 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+00:34:52.885 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+00:34:53.084 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+00:45:01.598 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+00:45:01.806 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+00:47:31.467 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+00:47:31.677 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+00:47:35.161 [main] INFO  testCases.TC002_LoginTest - **** Starting TC002_LoginPage ****
+00:47:37.719 [main] INFO  testCases.TC002_LoginTest - **** Finished TC002_LoginPage ****
+01:02:13.080 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+01:02:13.272 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+01:02:16.697 [main] INFO  testCases.TC002_LoginTest - **** Starting TC002_LoginPage ****
+01:02:20.020 [main] INFO  testCases.TC002_LoginTest - **** Finished TC002_LoginPage ****
+01:05:40.512 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+01:05:40.707 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+01:15:42.436 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+01:15:42.639 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+01:30:55.424 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+01:30:55.761 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+01:33:19.490 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+01:33:19.688 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+09:17:55.195 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+09:17:55.341 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+09:23:53.890 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+09:23:54.023 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+09:34:49.363 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+09:34:49.558 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+09:43:15.057 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+09:43:15.253 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+09:45:33.804 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+09:45:33.992 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+09:45:37.600 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:45:37.600 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:45:37.617 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:45:39.516 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:45:39.528 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:45:39.533 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:45:39.668 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:45:39.668 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:45:39.685 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:45:39.817 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:45:39.834 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:45:39.839 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:45:39.950 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:45:39.950 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:45:39.967 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:45:40.063 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:45:40.068 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:45:40.078 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:45:40.200 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:45:40.200 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:45:40.200 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:45:40.300 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:45:40.300 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:45:40.300 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:45:40.400 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:45:40.400 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:45:40.400 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:45:40.516 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:45:40.525 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:45:40.525 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:45:40.666 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:45:40.666 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:45:40.677 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:45:40.783 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:45:40.783 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:45:40.783 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:45:40.953 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:45:40.961 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:45:40.962 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:45:41.166 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:45:41.166 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:45:41.183 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:45:41.433 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:45:41.450 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:45:41.450 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:45:41.604 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:45:41.616 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:45:41.616 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:45:41.716 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:45:41.716 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:45:41.716 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:45:41.816 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:45:41.816 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:45:41.816 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:45:41.906 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:45:41.906 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:45:41.917 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:45:42.006 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:45:42.006 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:45:42.006 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:45:42.066 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:45:42.066 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:45:42.066 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:45:42.150 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:45:42.150 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:45:42.160 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:45:42.217 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:45:42.217 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:45:42.217 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:45:42.377 [main] INFO  testCases.TC003_LoginDDT - **** Starting TC003_LoginDDT ****
+09:45:45.898 [main] INFO  testCases.TC003_LoginDDT - **** Finished TC003_LoginDDT ****
+09:45:45.901 [main] INFO  testCases.TC003_LoginDDT - **** Starting TC003_LoginDDT ****
+09:45:56.890 [main] INFO  testCases.TC003_LoginDDT - **** Finished TC003_LoginDDT ****
+09:45:56.899 [main] INFO  testCases.TC003_LoginDDT - **** Starting TC003_LoginDDT ****
+09:46:08.523 [main] INFO  testCases.TC003_LoginDDT - **** Finished TC003_LoginDDT ****
+09:46:08.527 [main] INFO  testCases.TC003_LoginDDT - **** Starting TC003_LoginDDT ****
+09:46:20.514 [main] INFO  testCases.TC003_LoginDDT - **** Finished TC003_LoginDDT ****
+09:46:20.516 [main] INFO  testCases.TC003_LoginDDT - **** Starting TC003_LoginDDT ****
+09:46:23.311 [main] INFO  testCases.TC003_LoginDDT - **** Finished TC003_LoginDDT ****
+09:46:23.315 [main] INFO  testCases.TC003_LoginDDT - **** Starting TC003_LoginDDT ****
+09:46:35.208 [main] INFO  testCases.TC003_LoginDDT - **** Finished TC003_LoginDDT ****
+09:46:35.213 [main] INFO  testCases.TC003_LoginDDT - **** Starting TC003_LoginDDT ****
+09:46:47.047 [main] INFO  testCases.TC003_LoginDDT - **** Finished TC003_LoginDDT ****
+19:38:34.955 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\grouping.xml"
+19:38:35.173 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\grouping.xml
+
+19:38:41.924 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Starting TC001_TC001_AccountRegistrationTest  ****
+19:38:42.109 [main] INFO  testCases.TC001_AccountRegistrationTest - click on My Account link....
+19:38:42.660 [main] INFO  testCases.TC001_AccountRegistrationTest - click on Register link ....
+19:38:42.661 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details......
+19:38:44.879 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message....
+19:38:44.925 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Finished TC001_TC001_AccountRegistrationTest  ****
+19:38:47.815 [main] INFO  testCases.TC002_LoginTest - **** Starting TC002_LoginPage ****
+19:38:49.673 [main] INFO  testCases.TC002_LoginTest - **** Finished TC002_LoginPage ****
+09:12:36.397 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\grouping.xml"
+09:12:36.659 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\grouping.xml
+
+09:12:43.661 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Starting TC001_TC001_AccountRegistrationTest  ****
+09:12:43.813 [main] INFO  testCases.TC001_AccountRegistrationTest - click on My Account link....
+09:12:44.313 [main] INFO  testCases.TC001_AccountRegistrationTest - click on Register link ....
+09:12:44.315 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details......
+09:12:46.957 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message....
+09:12:47.007 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Finished TC001_TC001_AccountRegistrationTest  ****
+09:12:48.946 [main] INFO  testCases.TC002_LoginTest - **** Starting TC002_LoginPage ****
+09:12:50.487 [main] INFO  testCases.TC002_LoginTest - **** Finished TC002_LoginPage ****
+09:02:39.012 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+09:02:39.239 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+09:02:49.274 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:02:49.281 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:02:49.284 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:02:50.345 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:02:50.349 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:02:50.352 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:02:50.394 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:02:50.396 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:02:50.399 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:02:50.456 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:02:50.456 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:02:50.458 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:02:50.494 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:02:50.496 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:02:50.496 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:02:50.527 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:02:50.527 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:02:50.533 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:02:50.567 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:02:50.567 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:02:50.578 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:02:50.614 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:02:50.614 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:02:50.614 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:02:50.652 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:02:50.652 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:02:50.652 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:02:50.679 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:02:50.693 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:02:50.693 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:02:50.726 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:02:50.726 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:02:50.726 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:02:50.758 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:02:50.758 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:02:50.758 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:02:50.803 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:02:50.804 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:02:50.806 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:02:50.846 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:02:50.848 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:02:50.848 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:02:50.875 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:02:50.875 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:02:50.875 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:02:50.919 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:02:50.919 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:02:50.919 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:02:50.952 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:02:50.952 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:02:50.952 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:02:50.991 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:02:50.991 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:02:50.993 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:02:51.024 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:02:51.026 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:02:51.027 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:02:51.066 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:02:51.067 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:02:51.067 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:02:51.093 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:02:51.097 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:02:51.099 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:02:51.123 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:02:51.125 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:02:51.127 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:02:51.153 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+09:02:51.153 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+09:02:51.153 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+09:02:51.200 [main] INFO  testCases.TC003_LoginDDT - **** Starting TC003_LoginDDT ****
+09:02:53.784 [main] INFO  testCases.TC003_LoginDDT - **** Finished TC003_LoginDDT ****
+09:02:53.811 [main] INFO  testCases.TC003_LoginDDT - **** Starting TC003_LoginDDT ****
+09:03:05.533 [main] INFO  testCases.TC003_LoginDDT - **** Finished TC003_LoginDDT ****
+09:03:05.533 [main] INFO  testCases.TC003_LoginDDT - **** Starting TC003_LoginDDT ****
+09:03:18.341 [main] INFO  testCases.TC003_LoginDDT - **** Finished TC003_LoginDDT ****
+09:03:18.360 [main] INFO  testCases.TC003_LoginDDT - **** Starting TC003_LoginDDT ****
+09:03:29.360 [main] INFO  testCases.TC003_LoginDDT - **** Finished TC003_LoginDDT ****
+09:03:29.377 [main] INFO  testCases.TC003_LoginDDT - **** Starting TC003_LoginDDT ****
+09:03:32.909 [main] INFO  testCases.TC003_LoginDDT - **** Finished TC003_LoginDDT ****
+09:03:32.914 [main] INFO  testCases.TC003_LoginDDT - **** Starting TC003_LoginDDT ****
+09:03:44.223 [main] INFO  testCases.TC003_LoginDDT - **** Finished TC003_LoginDDT ****
+09:03:44.228 [main] INFO  testCases.TC003_LoginDDT - **** Starting TC003_LoginDDT ****
+09:03:56.108 [main] INFO  testCases.TC003_LoginDDT - **** Finished TC003_LoginDDT ****
+09:11:39.277 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+09:11:39.502 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+09:11:43.203 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Starting TC001_TC001_AccountRegistrationTest  ****
+09:11:43.371 [main] INFO  testCases.TC001_AccountRegistrationTest - click on My Account link....
+09:11:43.903 [main] INFO  testCases.TC001_AccountRegistrationTest - click on Register link ....
+09:11:43.906 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details......
+09:11:46.521 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message....
+09:11:46.558 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Finished TC001_TC001_AccountRegistrationTest  ****
+09:11:48.486 [main] INFO  testCases.TC002_LoginTest - **** Starting TC002_LoginPage ****
+09:11:50.272 [main] INFO  testCases.TC002_LoginTest - **** Finished TC002_LoginPage ****
+09:24:32.433 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+09:24:32.656 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+09:24:35.711 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Starting TC001_TC001_AccountRegistrationTest  ****
+09:24:35.861 [main] INFO  testCases.TC001_AccountRegistrationTest - click on My Account link....
+09:24:36.468 [main] INFO  testCases.TC001_AccountRegistrationTest - click on Register link ....
+09:24:36.470 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details......
+09:24:38.792 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message....
+09:24:38.837 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Finished TC001_TC001_AccountRegistrationTest  ****
+09:24:41.551 [main] INFO  testCases.TC002_LoginTest - **** Starting TC002_LoginPage ****
+09:24:43.370 [main] INFO  testCases.TC002_LoginTest - **** Finished TC002_LoginPage ****
+09:26:24.258 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+09:26:24.483 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+09:26:27.628 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Starting TC001_TC001_AccountRegistrationTest  ****
+09:26:27.773 [main] INFO  testCases.TC001_AccountRegistrationTest - click on My Account link....
+09:26:28.273 [main] INFO  testCases.TC001_AccountRegistrationTest - click on Register link ....
+09:26:28.273 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details......
+09:26:29.132 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message....
+09:26:30.713 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Finished TC001_TC001_AccountRegistrationTest  ****
+09:26:32.709 [main] INFO  testCases.TC002_LoginTest - **** Starting TC002_LoginPage ****
+09:26:34.618 [main] INFO  testCases.TC002_LoginTest - **** Finished TC002_LoginPage ****
+09:34:44.410 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+09:34:44.647 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+09:34:47.204 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Starting TC001_TC001_AccountRegistrationTest  ****
+09:34:47.343 [main] INFO  testCases.TC001_AccountRegistrationTest - click on My Account link....
+09:34:47.882 [main] INFO  testCases.TC001_AccountRegistrationTest - click on Register link ....
+09:34:47.885 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details......
+09:34:48.655 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message....
+09:34:50.664 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Finished TC001_TC001_AccountRegistrationTest  ****
+09:34:54.177 [main] INFO  testCases.TC002_LoginTest - **** Starting TC002_LoginPage ****
+09:34:56.400 [main] INFO  testCases.TC002_LoginTest - **** Finished TC002_LoginPage ****
+09:54:23.352 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+09:54:23.574 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml
+
+09:54:25.802 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Starting TC001_TC001_AccountRegistrationTest  ****
+09:54:25.926 [main] INFO  testCases.TC001_AccountRegistrationTest - click on My Account link....
+09:54:26.269 [main] INFO  testCases.TC001_AccountRegistrationTest - click on Register link ....
+09:54:26.270 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details......
+09:54:27.876 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message....
+09:54:27.945 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Finished TC001_TC001_AccountRegistrationTest  ****
+09:54:29.799 [main] INFO  testCases.TC002_LoginTest - **** Starting TC002_LoginPage ****
+09:54:31.310 [main] INFO  testCases.TC002_LoginTest - **** Finished TC002_LoginPage ****
+00:18:27.724 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\grid_docker.xml"
+00:18:27.922 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\grid_docker.xml
+
+00:20:28.083 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\grid_docker.xml"
+00:20:28.250 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\grid_docker.xml
+
+00:27:00.554 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\grid_docker.xml"
+00:28:19.212 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\grid_docker.xml"
+00:28:19.382 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\MAHESH\eclipse-workspace\OpenCartV121\grid_docker.xml
+
+08:24:53.579 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+08:25:09.530 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Starting TC001_TC001_AccountRegistrationTest  ****
+08:25:09.657 [main] INFO  testCases.TC001_AccountRegistrationTest - click on My Account link....
+08:25:10.124 [main] INFO  testCases.TC001_AccountRegistrationTest - click on Register link ....
+08:25:10.125 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details......
+08:25:20.646 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message....
+08:25:20.687 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Finished TC001_TC001_AccountRegistrationTest  ****
+08:25:23.017 [main] INFO  testCases.TC002_LoginTest - **** Starting TC002_LoginPage ****
+08:25:24.532 [main] INFO  testCases.TC002_LoginTest - **** Finished TC002_LoginPage ****
+08:26:02.832 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MAHESH\eclipse-workspace\OpenCartV121\master.xml"
+08:26:05.010 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Starting TC001_TC001_AccountRegistrationTest  ****
+08:26:05.080 [main] INFO  testCases.TC001_AccountRegistrationTest - click on My Account link....
+08:26:05.459 [main] INFO  testCases.TC001_AccountRegistrationTest - click on Register link ....
+08:26:05.459 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details......
+08:26:06.017 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message....
+08:26:07.385 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Finished TC001_TC001_AccountRegistrationTest  ****
+08:26:09.758 [main] INFO  testCases.TC002_LoginTest - **** Starting TC002_LoginPage ****
+08:26:11.415 [main] INFO  testCases.TC002_LoginTest - **** Finished TC002_LoginPage ****
